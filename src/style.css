@@ -1,9 +1,9 @@
 /* Sizes and light colours measured on claude.ai/code, December 2026. Cards adapted from claude-history. */
 @import "katex/dist/katex.min.css";
 
-/* Inter and IBM Plex Mono stand in for claude.ai's own fonts, which aren't licensed for others. Inter's italics are Latin only. */
+/* Inter and Anthrosevka stand in for claude.ai's own fonts, which aren't licensed for others. Inter's italics are Latin only. */
 @import "@fontsource-variable/inter/index.css";
-@font-face { font-family: "IBM Plex Mono"; src: url("@ibm/plex-mono/fonts/complete/woff2/IBMPlexMono-Regular.woff2"); }
+@font-face { font-family: "Anthrosevka Mono"; src: url("../fonts/AnthrosevkaMono-Regular.woff2"); }
 @font-face { font-family: "Inter Variable"; font-weight: 100 900; font-style: italic; src: url("@fontsource-variable/inter/files/inter-latin-wght-italic.woff2"); }
 
 :root {
@@ -23,7 +23,7 @@
   --green: light-dark(#2c6b1f, #8fc97f);
   --red: light-dark(#b53333, #e5806f);
   --sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --mono: "Anthrosevka Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 }
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }

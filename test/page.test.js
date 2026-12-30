@@ -81,7 +81,7 @@ test("an --offline page needs no network", async () => {
   await checkConversation(page);
   await page.locator(".steps-h").first().click();
   await page.getByText("Listed the files").click();
-  for (const font of ["Inter Variable", "IBM Plex Mono"]) {
+  for (const font of ["Inter Variable", "Anthrosevka Mono"]) {
     await page.waitForFunction((name) => [...document.fonts].some((f) => f.family.includes(name) && f.status === "loaded"), font);
   }
   assert.deepEqual([problems, requests], [[], []]);
