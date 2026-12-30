@@ -79,7 +79,11 @@ test("an --offline page needs no network", async () => {
   convert(join(dir, "s1.jsonl"), "--offline", "--viewer", "dist/viewer.js", "-o", out);
   const { page, problems, requests } = await open(`file://${out}`, { online: false });
   await checkConversation(page);
-  await page.waitForFunction(() => [...document.fonts].some((f) => /Inter Variable/.test(f.family) &&f.status === "loaded"));
+  await page.locator(".steps-h").first().click();
+  await page.getByText("Listed the files").click();
+  for (const font of ["Inter Variable", "IBM Plex Mono"]) {
+    await page.waitForFunction((name) => [...document.fonts].some((f) => f.family.includes(name) && f.status === "loaded"), font);
+  }
   assert.deepEqual([problems, requests], [[], []]);
 });
 

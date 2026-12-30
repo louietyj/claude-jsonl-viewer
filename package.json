@@ -11,6 +11,7 @@
   },
   "devDependencies": {
     "@fontsource-variable/inter": "^6.0.1",
+    "@ibm/plex-mono": "^2.5.0",
     "dompurify": "^3.5.2",
     "esbuild": "^0.28.2",
     "highlight.js": "^11.13.0",
