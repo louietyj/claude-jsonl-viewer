@@ -1,0 +1,20 @@
+{
+  "name": "claude-jsonl-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "View Claude Code JSONL transcripts the way claude.ai shows them",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "npm run build && node --test"
+  },
+  "devDependencies": {
+    "dompurify": "^3.5.2",
+    "esbuild": "^0.28.2",
+    "highlight.js": "^11.13.0",
+    "katex": "^0.19.5",
+    "marked": "^18.4.5",
+    "playwright-core": "^1.66.1"
+  }
+}
