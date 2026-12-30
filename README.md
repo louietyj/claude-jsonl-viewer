@@ -30,4 +30,4 @@ npm test    # builds dist/, then tests it in Chrome (CHROME=<path> to pick one)
 
 A push to `main` tests and deploys `dist/` to GitHub Pages.
 
-The renderer and parser come from [claude-history](https://github.com/puIad/claude-history) (MIT), a Windows app that looks like Claude's desktop app. Not affiliated with Anthropic.
+The renderer and parser come from [claude-history](https://github.com/puIad/claude-history) (MIT), a Windows app that looks like Claude's desktop app. The font is [Inter](https://github.com/rsms/inter) (SIL Open Font License). Not affiliated with Anthropic.
