@@ -79,7 +79,7 @@ test("an --offline page needs no network", async () => {
   convert(join(dir, "s1.jsonl"), "--offline", "--viewer", "dist/viewer.js", "-o", out);
   const { page, problems, requests } = await open(`file://${out}`, { online: false });
   await checkConversation(page);
-  await page.waitForFunction(() => [...document.fonts].some((f) => f.family === "Inter" && f.status === "loaded"));
+  await page.waitForFunction(() => [...document.fonts].some((f) => /Inter Variable/.test(f.family) &&f.status === "loaded"));
   assert.deepEqual([problems, requests], [[], []]);
 });
 
